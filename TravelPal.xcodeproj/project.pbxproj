@@ -1,0 +1,360 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A1000001 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000001 /* AppDelegate.swift */; };
+		A1000002 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000002 /* SceneDelegate.swift */; };
+		A1000003 /* LoginViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000003 /* LoginViewController.swift */; };
+		A1000004 /* MainTabBarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000004 /* MainTabBarController.swift */; };
+		A1000005 /* ChecklistItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000005 /* ChecklistItem.swift */; };
+		A1000006 /* PackingItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000006 /* PackingItem.swift */; };
+		A1000007 /* ItineraryItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000007 /* ItineraryItem.swift */; };
+		A1000008 /* BudgetItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000008 /* BudgetItem.swift */; };
+		A1000009 /* TravelDataManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000009 /* TravelDataManager.swift */; };
+		A1000010 /* ChecklistViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000010 /* ChecklistViewModel.swift */; };
+		A1000011 /* PackingListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000011 /* PackingListViewModel.swift */; };
+		A1000012 /* ItineraryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000012 /* ItineraryViewModel.swift */; };
+		A1000013 /* BudgetTrackingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000013 /* BudgetTrackingViewModel.swift */; };
+		A1000014 /* ChecklistViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000014 /* ChecklistViewController.swift */; };
+		A1000015 /* PackingListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000015 /* PackingListViewController.swift */; };
+		A1000016 /* ItineraryViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000016 /* ItineraryViewController.swift */; };
+		A1000017 /* BudgetTrackingViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000017 /* BudgetTrackingViewController.swift */; };
+		A1000018 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A2000018 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A2000001 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		A2000002 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		A2000003 /* LoginViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewController.swift; sourceTree = "<group>"; };
+		A2000004 /* MainTabBarController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabBarController.swift; sourceTree = "<group>"; };
+		A2000005 /* ChecklistItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChecklistItem.swift; sourceTree = "<group>"; };
+		A2000006 /* PackingItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PackingItem.swift; sourceTree = "<group>"; };
+		A2000007 /* ItineraryItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItineraryItem.swift; sourceTree = "<group>"; };
+		A2000008 /* BudgetItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudgetItem.swift; sourceTree = "<group>"; };
+		A2000009 /* TravelDataManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TravelDataManager.swift; sourceTree = "<group>"; };
+		A2000010 /* ChecklistViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChecklistViewModel.swift; sourceTree = "<group>"; };
+		A2000011 /* PackingListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PackingListViewModel.swift; sourceTree = "<group>"; };
+		A2000012 /* ItineraryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItineraryViewModel.swift; sourceTree = "<group>"; };
+		A2000013 /* BudgetTrackingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudgetTrackingViewModel.swift; sourceTree = "<group>"; };
+		A2000014 /* ChecklistViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChecklistViewController.swift; sourceTree = "<group>"; };
+		A2000015 /* PackingListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PackingListViewController.swift; sourceTree = "<group>"; };
+		A2000016 /* ItineraryViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItineraryViewController.swift; sourceTree = "<group>"; };
+		A2000017 /* BudgetTrackingViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudgetTrackingViewController.swift; sourceTree = "<group>"; };
+		A2000018 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A2000019 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A3000001 /* TravelPal.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TravelPal.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B1000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C1000001 = {
+			isa = PBXGroup;
+			children = (
+				C1000002 /* TravelPal */,
+				C1000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C1000002 /* TravelPal */ = {
+			isa = PBXGroup;
+			children = (
+				A2000001 /* AppDelegate.swift */,
+				A2000002 /* SceneDelegate.swift */,
+				A2000003 /* LoginViewController.swift */,
+				A2000004 /* MainTabBarController.swift */,
+				C1000004 /* Model */,
+				C1000005 /* ViewModel */,
+				C1000006 /* View */,
+				A2000018 /* Assets.xcassets */,
+				A2000019 /* Info.plist */,
+			);
+			path = TravelPal;
+			sourceTree = "<group>";
+		};
+		C1000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A3000001 /* TravelPal.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C1000004 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				A2000005 /* ChecklistItem.swift */,
+				A2000006 /* PackingItem.swift */,
+				A2000007 /* ItineraryItem.swift */,
+				A2000008 /* BudgetItem.swift */,
+				A2000009 /* TravelDataManager.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		C1000005 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				A2000010 /* ChecklistViewModel.swift */,
+				A2000011 /* PackingListViewModel.swift */,
+				A2000012 /* ItineraryViewModel.swift */,
+				A2000013 /* BudgetTrackingViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		C1000006 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				A2000014 /* ChecklistViewController.swift */,
+				A2000015 /* PackingListViewController.swift */,
+				A2000016 /* ItineraryViewController.swift */,
+				A2000017 /* BudgetTrackingViewController.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D1000001 /* TravelPal */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E1000002 /* Build configuration list for PBXNativeTarget "TravelPal" */;
+			buildPhases = (
+				D1000002 /* Sources */,
+				B1000001 /* Frameworks */,
+				D1000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TravelPal;
+			productName = TravelPal;
+			productReference = A3000001 /* TravelPal.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E1000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = E1000003 /* Build configuration list for PBXProject "TravelPal" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C1000001;
+			productRefGroup = C1000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D1000001 /* TravelPal */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D1000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1000018 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D1000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1000001 /* AppDelegate.swift in Sources */,
+				A1000002 /* SceneDelegate.swift in Sources */,
+				A1000003 /* LoginViewController.swift in Sources */,
+				A1000004 /* MainTabBarController.swift in Sources */,
+				A1000005 /* ChecklistItem.swift in Sources */,
+				A1000006 /* PackingItem.swift in Sources */,
+				A1000007 /* ItineraryItem.swift in Sources */,
+				A1000008 /* BudgetItem.swift in Sources */,
+				A1000009 /* TravelDataManager.swift in Sources */,
+				A1000010 /* ChecklistViewModel.swift in Sources */,
+				A1000011 /* PackingListViewModel.swift in Sources */,
+				A1000012 /* ItineraryViewModel.swift in Sources */,
+				A1000013 /* BudgetTrackingViewModel.swift in Sources */,
+				A1000014 /* ChecklistViewController.swift in Sources */,
+				A1000015 /* PackingListViewController.swift in Sources */,
+				A1000016 /* ItineraryViewController.swift in Sources */,
+				A1000017 /* BudgetTrackingViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		F1000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F1000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F1000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = TravelPal/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.travelpal.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F1000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = TravelPal/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.travelpal.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E1000002 /* Build configuration list for PBXNativeTarget "TravelPal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F1000003 /* Debug */,
+				F1000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E1000003 /* Build configuration list for PBXProject "TravelPal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F1000001 /* Debug */,
+				F1000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E1000001 /* Project object */;
+}
